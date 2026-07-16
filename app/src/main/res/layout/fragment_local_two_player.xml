@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_cyber_grid"
+    android:paddingStart="12dp"
+    android:paddingTop="4dp"
+    android:paddingEnd="12dp"
+    tools:context=".ui.pvp.LocalTwoPlayerFragment">
+
+    <ImageButton
+        android:id="@+id/backButton"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="56dp"
+        android:background="@android:color/transparent"
+        android:contentDescription="@string/pva_back"
+        android:src="@drawable/ic_back"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/twoPlayerTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="44dp"
+        android:layout_marginTop="56dp"
+        android:fontFamily="sans-serif-black"
+        android:gravity="center"
+        android:text="@string/local_two_player_title"
+        android:textColor="@color/cyber_cyan"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.37"
+        app:layout_constraintStart_toEndOf="@+id/backButton"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <LinearLayout
+        android:id="@+id/blackPlayerCard"
+        android:layout_width="0dp"
+        android:layout_height="72dp"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/bg_game_card"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="14dp"
+        android:paddingEnd="14dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/twoPlayerTitle">
+
+        <TextView
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:background="@drawable/bg_avatar_cyan"
+            android:fontFamily="serif"
+            android:gravity="center"
+            android:text="@string/local_two_player_black_king_symbol"
+            android:textColor="@color/cyber_surface_lowest"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/blackPlayerName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/cyber_text"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                tools:text="Người chơi 2" />
+
+            <TextView
+                android:id="@+id/blackPlayerStatus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="3dp"
+                android:fontFamily="monospace"
+                android:textColor="@color/cyber_text_muted"
+                android:textSize="10sp"
+                tools:text="Quân Đen" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/blackCapturedText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="serif"
+            android:textColor="@color/cyber_cyan"
+            android:textSize="16sp"
+            tools:text="♙♘" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/statusText"
+        android:layout_width="0dp"
+        android:layout_height="28dp"
+        android:fontFamily="monospace"
+        android:gravity="center"
+        android:textColor="@color/cyber_cyan"
+        android:textSize="12sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/blackPlayerCard"
+        tools:text="Đến lượt quân Trắng" />
+
+    <GridLayout
+        android:id="@+id/localBoard"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:alignmentMode="alignBounds"
+        android:background="@drawable/bg_board_panel"
+        android:columnCount="8"
+        android:padding="3dp"
+        android:rowCount="8"
+        android:useDefaultMargins="false"
+        app:layout_constraintDimensionRatio="1:1"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/statusText" />
+
+    <LinearLayout
+        android:id="@+id/whitePlayerCard"
+        android:layout_width="0dp"
+        android:layout_height="72dp"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/bg_game_card"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="14dp"
+        android:paddingEnd="14dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/localBoard">
+
+        <TextView
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:background="@drawable/bg_avatar_cyan"
+            android:fontFamily="serif"
+            android:gravity="center"
+            android:text="@string/local_two_player_white_king_symbol"
+            android:textColor="@color/cyber_surface_lowest"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/whitePlayerName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/cyber_text"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                tools:text="Người chơi 1" />
+
+            <TextView
+                android:id="@+id/whitePlayerStatus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="3dp"
+                android:fontFamily="monospace"
+                android:textColor="@color/cyber_text_muted"
+                android:textSize="10sp"
+                tools:text="Quân Trắng" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/whiteCapturedText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="serif"
+            android:textColor="@color/cyber_cyan"
+            android:textSize="16sp"
+            tools:text="♟♞" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/localBottomBar"
+        android:layout_width="0dp"
+        android:layout_height="64dp"
+        android:layout_marginBottom="70dp"
+        android:background="@drawable/bg_bottom_bar"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:paddingHorizontal="8dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <TextView
+            android:id="@+id/undoButton"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:fontFamily="monospace"
+            android:gravity="center"
+            android:text="@string/local_two_player_undo"
+            android:textColor="@color/cyber_text_muted"
+            android:textSize="10sp" />
+
+        <TextView
+            android:id="@+id/restartButton"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:fontFamily="monospace"
+            android:gravity="center"
+            android:text="@string/local_two_player_restart"
+            android:textColor="@color/cyber_text_muted"
+            android:textSize="10sp" />
+
+        <TextView
+            android:id="@+id/resignButton"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:fontFamily="monospace"
+            android:gravity="center"
+            android:text="@string/local_two_player_resign"
+            android:textColor="@color/cyber_text_muted"
+            android:textSize="10sp" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

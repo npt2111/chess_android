@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "93060689718",
+    "project_id": "dev-thuan21",
+    "storage_bucket": "dev-thuan21.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:93060689718:android:e198aa9ab0f169ec064d97",
+        "android_client_info": {
+          "package_name": "com.example.chess"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAGXsJMPNCZ6VcLd6kkK38ePLkrZthXjbU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

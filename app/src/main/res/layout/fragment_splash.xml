@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_splash"
+    android:paddingHorizontal="32dp"
+    tools:context=".ui.splash.SplashFragment">
+
+    <FrameLayout
+        android:id="@+id/homeLogoContainer"
+        android:layout_width="232dp"
+        android:layout_height="232dp"
+        android:layout_marginStart="64dp"
+        android:layout_marginTop="76dp"
+        android:layout_marginEnd="64dp"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <com.example.chess.ui.common.NeonBorderView
+            android:id="@+id/homeLogoGlow"
+            android:layout_width="232dp"
+            android:layout_height="232dp"
+            android:layout_gravity="center"
+            android:alpha="0.95" />
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/chessLogo"
+            android:layout_width="220dp"
+            android:layout_height="220dp"
+            android:layout_gravity="center"
+            android:contentDescription="@string/chess_logo"
+            android:elevation="8dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/logochess"
+            app:shapeAppearanceOverlay="@style/ShapeAppearance.Chess.LogoRound"
+            app:strokeColor="@color/cyber_cyan_bright"
+            app:strokeWidth="1.5dp" />
+    </FrameLayout>
+
+
+    <TextView
+        android:id="@+id/appTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:fontFamily="sans-serif-black"
+        android:letterSpacing="0"
+        android:text="@string/splash_title"
+        android:textColor="@color/cyber_cyan"
+        android:textSize="48sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/homeLogoContainer" />
+
+    <LinearLayout
+        android:id="@+id/splashStatusRow"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="86dp"
+        android:gravity="center"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toTopOf="@id/footerMeta"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <ImageView
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:contentDescription="@null"
+            android:src="@drawable/ic_terminal" />
+
+        <TextView
+            android:id="@+id/splashStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:fontFamily="monospace"
+            android:letterSpacing="0.1"
+            android:text="@string/splash_status"
+            android:textColor="@color/cyber_cyan"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/footerMeta"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="44dp"
+        android:gravity="center"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:fontFamily="monospace"
+            android:text="@string/splash_core"
+            android:textColor="#66849396"
+            android:textSize="12sp" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:fontFamily="monospace"
+            android:gravity="end"
+            android:text="@string/splash_link"
+            android:textColor="#66849396"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

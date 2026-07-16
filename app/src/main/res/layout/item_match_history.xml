@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/historyCard"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="16dp"
+    android:minHeight="184dp"
+    app:cardBackgroundColor="@color/history_card_background"
+    app:cardCornerRadius="22dp"
+    app:cardElevation="0dp"
+    app:strokeColor="@color/history_stroke_neutral"
+    app:strokeWidth="1dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="18dp">
+
+        <View
+            android:id="@+id/historyLeftAccent"
+            android:layout_width="3dp"
+            android:layout_height="0dp"
+            android:layout_marginStart="-18dp"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <FrameLayout
+            android:id="@+id/historyIconContainer"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:background="@drawable/bg_history_icon_victory"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <ImageView
+                android:id="@+id/historyModeIcon"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:layout_gravity="center"
+                android:contentDescription="@null"
+                android:src="@drawable/ic_robot"
+                app:tint="@color/history_victory_text" />
+        </FrameLayout>
+
+        <TextView
+            android:id="@+id/historyModeTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="18dp"
+            android:layout_marginEnd="12dp"
+            android:ellipsize="end"
+            android:maxLines="2"
+            android:textColor="@color/cyber_text"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toStartOf="@id/historyResult"
+            app:layout_constraintStart_toEndOf="@id/historyIconContainer"
+            app:layout_constraintTop_toTopOf="@id/historyIconContainer"
+            tools:text="Player vs AI" />
+
+        <TextView
+            android:id="@+id/historyGameNumber"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="18dp"
+            android:layout_marginTop="6dp"
+            android:fontFamily="monospace"
+            android:letterSpacing="0.08"
+            android:textColor="@color/history_text_dim"
+            android:textSize="12sp"
+            app:layout_constraintEnd_toStartOf="@id/historyResult"
+            app:layout_constraintStart_toEndOf="@id/historyIconContainer"
+            app:layout_constraintTop_toBottomOf="@id/historyModeTitle"
+            tools:text="GAME #8492" />
+
+        <TextView
+            android:id="@+id/historyResult"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:background="@drawable/bg_history_badge_victory"
+            android:fontFamily="monospace"
+            android:gravity="center"
+            android:letterSpacing="0.08"
+            android:minWidth="116dp"
+            android:paddingHorizontal="16dp"
+            android:textColor="@color/history_victory_text"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="VICTORY" />
+
+        <View
+            android:id="@+id/historyTopDivider"
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_marginTop="10dp"
+            android:background="@color/history_divider"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/historyIconContainer" />
+
+        <TextView
+            android:id="@+id/historyPrimaryLabel"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:fontFamily="monospace"
+            android:textColor="@color/history_label"
+            android:textSize="10sp"
+            app:layout_constraintEnd_toStartOf="@id/historyPerformanceLabel"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/historyTopDivider"
+            tools:text="OPPONENT" />
+
+        <TextView
+            android:id="@+id/historyPerformanceLabel"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:fontFamily="monospace"
+            android:gravity="end"
+            android:textColor="@color/history_label"
+            android:textSize="10sp"
+            app:layout_constraintBaseline_toBaselineOf="@id/historyPrimaryLabel"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/historyPrimaryLabel"
+            tools:text="PERFORMANCE" />
+
+        <TextView
+            android:id="@+id/historyPrimaryValue"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:layout_marginEnd="12dp"
+            android:fontFamily="monospace"
+            android:maxLines="2"
+            android:textColor="@color/cyber_cyan_bright"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toStartOf="@id/historyPerformanceValue"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/historyPrimaryLabel"
+            tools:text="Chess AI · Hard" />
+
+        <TextView
+            android:id="@+id/historyPerformanceValue"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:fontFamily="monospace"
+            android:gravity="end"
+            android:maxLines="2"
+            android:textColor="@color/cyber_text"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:layout_constraintBaseline_toBaselineOf="@id/historyPrimaryValue"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/historyPrimaryValue"
+            tools:text="42 moves · 08:31" />
+
+        <View
+            android:id="@+id/historyBottomDivider"
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_marginTop="12dp"
+            android:background="@color/history_divider"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/historyPrimaryValue" />
+
+        <TextView
+            android:id="@+id/historyReason"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:layout_marginEnd="12dp"
+            android:fontFamily="monospace"
+            android:textColor="@color/cyber_text"
+            android:textSize="10sp"
+            app:layout_constraintEnd_toStartOf="@id/historyDate"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/historyBottomDivider"
+            tools:text="End: Checkmate" />
+
+        <TextView
+            android:id="@+id/historyDate"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:fontFamily="monospace"
+            android:gravity="end"
+            android:textColor="@color/history_text_dim"
+            android:textSize="10sp"
+            app:layout_constraintBaseline_toBaselineOf="@id/historyReason"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/historyReason"
+            tools:text="Jul 15, 2026 · 8:24 PM" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

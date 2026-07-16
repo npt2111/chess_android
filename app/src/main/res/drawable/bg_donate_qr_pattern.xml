@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/cyber_surface_lowest" />
+        </shape>
+    </item>
+    <item android:left="12dp" android:top="12dp" android:right="82dp" android:bottom="82dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/cyber_cyan_bright" />
+        </shape>
+    </item>
+    <item android:left="18dp" android:top="18dp" android:right="88dp" android:bottom="88dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/cyber_surface_lowest" />
+        </shape>
+    </item>
+    <item android:left="82dp" android:top="12dp" android:right="12dp" android:bottom="82dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/cyber_cyan_bright" />
+        </shape>
+    </item>
+    <item android:left="88dp" android:top="18dp" android:right="18dp" android:bottom="88dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/cyber_surface_lowest" />
+        </shape>
+    </item>
+    <item android:left="12dp" android:top="82dp" android:right="82dp" android:bottom="12dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/cyber_cyan_bright" />
+        </shape>
+    </item>
+    <item android:left="18dp" android:top="88dp" android:right="88dp" android:bottom="18dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/cyber_surface_lowest" />
+        </shape>
+    </item>
+    <item android:left="48dp" android:top="48dp" android:right="48dp" android:bottom="48dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/white" />
+        </shape>
+    </item>
+    <item android:left="62dp" android:top="34dp" android:right="40dp" android:bottom="74dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/cyber_cyan" />
+        </shape>
+    </item>
+    <item android:left="76dp" android:top="62dp" android:right="22dp" android:bottom="40dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/cyber_cyan_bright" />
+        </shape>
+    </item>
+    <item android:left="42dp" android:top="78dp" android:right="62dp" android:bottom="22dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/cyber_text" />
+        </shape>
+    </item>
+</layer-list>
